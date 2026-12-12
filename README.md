@@ -96,7 +96,7 @@ Linked-data contexts for the provider's vocabulary.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Uniprot Domain Security](https://apis.io/security/uniprot/uniprot-domain-security/)
+- [UniProt Domain Security](https://apis.io/security/uniprot/uniprot-domain-security/)
 
 #### Plans and pricing (1)
 
@@ -125,18 +125,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 20.5** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 30.7 |
+| Discoverability | 71.4 |
+| Contract quality | 36.5 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 10.5 |
+| Access clarity | 8.5 |
 
-**Agent readiness 13.6** — agent-aware
+**Agent readiness 13.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -159,8 +159,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.7** — Health
+**Regulatory alignment 7.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uniprot/](https://apis.io/providers/uniprot/).
 
