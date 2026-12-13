@@ -121,7 +121,13 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://uniprot.org)
+- [Documentation](https://www.uniprot.org/help/api)
+- [Getting started](https://www.uniprot.org/help/getting_started)
+- [API reference](https://www.uniprot.org/help/api)
+- [Support](https://www.uniprot.org/help/contact)
 - [Blog](https://www.uniprot.org/blog/)
+- [Terms of service](https://www.uniprot.org/help/license)
+- [Privacy policy](https://www.uniprot.org/help/privacy)
 
 ## API Evangelist rating
 
